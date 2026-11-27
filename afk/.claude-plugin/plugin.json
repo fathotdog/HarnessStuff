@@ -1,0 +1,8 @@
+{
+  "name": "afk",
+  "version": "0.1.0",
+  "author": {
+    "name": "nornor"
+  },
+  "description": "無人值守模式：使用者離開時不再問問題、跑完交辦工作、裁示題擱置，結束時交接並給接續 prompt。"
+}

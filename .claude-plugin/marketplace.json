@@ -1,9 +1,10 @@
 {
   "name": "nornor-mods",
-  "description": "nornor 自製的 Claude Code mod：cache-timer、portfolio-snapshot 等。",
+  "description": "nornor 自製的 Claude Code mod：cache-timer、portfolio-snapshot、afk 等。",
   "owner": { "name": "nornor" },
   "plugins": [
     { "name": "cache-timer", "source": "./cache-timer" },
-    { "name": "portfolio-snapshot", "source": "./portfolio-snapshot" }
+    { "name": "portfolio-snapshot", "source": "./portfolio-snapshot" },
+    { "name": "afk", "source": "./afk" }
   ]
 }

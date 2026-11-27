@@ -81,3 +81,18 @@ claude plugin test ./cache-timer
 - Google Sheets 連接器；專案 `CLAUDE.md` 寫上「交易紀錄」試算表 ID（沒寫時會用 Drive 搜尋）
 - Future Assistant 本機 repo 與它的 `.env.local`（統一期貨正式帳號，唯讀）
 - [uv](https://docs.astral.sh/uv/)（跑報酬計算與截圖拼接腳本）
+
+### afk
+
+一個 skill：要離開電腦前輸入 `/afk:afk <這輪要做的事>`（沒寫就接續對話中正在做的事），Claude 進入無人值守模式。
+
+- 不再問問題：實作細節照 repo 慣例直接做、記成「afk 代決」；規格、範圍、多方案取捨等裁示題不代決，寫進交接改做下一件。
+- 只做可逆、只在本機的事：push、部署、寄信、改共用文件、刪檔或刪資料都留到使用者回來，記進「待你執行」。
+- 同一個問題換兩種做法都不過就停，記下現象改做下一件。
+- 結束時回報做完了什麼、afk 代決、待裁示、待你執行、卡住，最後附一段貼上就能接續的 prompt。
+
+只能由使用者輸入啟動（`disable-model-invocation`），模型不會自己進入 afk 模式。專案若在 `CLAUDE.md` 或專案自己的 skill 寫了 afk 補充規則，以補充規則為準。
+
+```
+/plugin install afk --marketplace fathotdog/HarnessStuff
+```
